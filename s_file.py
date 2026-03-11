@@ -1,1 +1,2 @@
 print('bara')
+print('bere')
